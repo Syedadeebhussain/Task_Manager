@@ -1,0 +1,105 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #a8c0ff, #3f2b96);
+  margin: 0;
+  padding: 0;
+}
+.container {
+  width: 90%;
+  max-width: 850px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+form input,
+form textarea,
+form select,
+form button {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+form button {
+  background: #4a6cf7;
+  color: white;
+  border: none;
+  transition: 0.3s;
+}
+form button:hover {
+  background: #3554d3;
+}
+
+#search {
+  padding: 10px;
+  width: 100%;
+  margin: 15px 0;
+  border-radius: 6px;
+  border: 1px solid #bbb;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+table th {
+  background: #4a6cf7;
+  color: white;
+  padding: 12px;
+  border: none;
+}
+
+table td {
+  padding: 12px;
+  background: #fafafa;
+  border-bottom: 1px solid #ddd;
+}
+
+button {
+  cursor: pointer;
+  border-radius: 5px;
+  padding: 6px 12px;
+  border: none;
+  font-size: 14px;
+}
+
+.edit-btn {
+  background: #007bff;
+  color: white;
+}
+.edit-btn:hover {
+  background: #0062cc;
+}
+
+.delete-btn {
+  background: #dc3545;
+  color: white;
+}
+.delete-btn:hover {
+  background: #bb2535;
+}
+
+
+.status-btn {
+  background: #28a745;
+  color: white;
+}
+.status-btn:hover {
+  background: #1f7f33;
+}
+
+table tr:hover td {
+  background: #f1f4ff;
+  transition: 0.2s;
+}
+
